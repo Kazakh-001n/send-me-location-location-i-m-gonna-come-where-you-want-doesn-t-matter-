@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+    <main class="top-section">
+        <h1>IP Address Tracker</h1>
+        
+        <div class="search-container">
+            <input type="text" id="ipInput" placeholder="Search for any IP address or domain">
+            <button id="searchBtn">></button>
+        </div>
+
+        <div class="info-card">
+            <div class="info-item">
+                <p class="label">IP ADDRESS</p>
+                <p id="resIp" class="value">--</p>
+            </div>
+            <div class="info-item border">
+                <p class="label">LOCATION</p>
+                <p id="resLoc" class="value">--</p>
+            </div>
+            <div class="info-item border">
+                <p class="label">TIMEZONE</p>
+                <p id="resTime" class="value">--</p>
+            </div>
+            <div class="info-item border">
+                <p class="label">ISP</p>
+                <p id="resIsp" class="value">--</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

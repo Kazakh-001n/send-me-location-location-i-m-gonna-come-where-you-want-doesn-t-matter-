@@ -1,0 +1,70 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+.top-section {
+    background: url('https://raw.githubusercontent.com/frontendmentor/ip-address-tracker-master/master/images/pattern-bg-desktop.png');
+    background-size: cover;
+    height: 280px;
+    padding-top: 30px;
+    text-align: center;
+    position: relative;
+    z-index: 1000;
+}
+
+h1 { color: white; margin-bottom: 30px; }
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+input {
+    width: 80%;
+    padding: 15px;
+    border: none;
+    border-radius: 15px 0 0 15px;
+    font-size: 18px;
+}
+
+button {
+    width: 60px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 0 15px 15px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.info-card {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: absolute;
+    left: 0; right: 0; top: 180px;
+}
+
+.info-item { flex: 1; text-align: left; padding: 0 20px; }
+.border { border-left: 1px solid #ddd; }
+
+.label { font-size: 10px; color: #999; font-weight: bold; letter-spacing: 2px; margin-bottom: 10px; }
+.value { font-size: 20px; font-weight: bold; color: #222; }
+
+#map { height: calc(100vh - 280px); width: 100%; }
+
+/* --- MEDIA QUERIES --- */
+@media (max-width: 768px) {
+    .info-card {
+        flex-direction: column;
+        top: 150px;
+        text-align: center;
+    }
+    .info-item { padding: 10px 0; }
+    .border { border: none; }
+}
